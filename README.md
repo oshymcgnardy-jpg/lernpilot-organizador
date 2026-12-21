@@ -16,7 +16,8 @@ O chat então lê `CLAUDE.md` (regras) e `chats/N-....md` (o trabalho dele).
 
 | Chat | Trabalho | Arquivo | Estado |
 | --- | --- | --- | --- |
-| 1 | Notas e Provas, o rascunho | [chats/1-notas-e-provas.md](chats/1-notas-e-provas.md) | Em andamento |
+| 0 | Coordenação: o chat base, que montou o rascunho e este organizador | [chats/0-coordenacao.md](chats/0-coordenacao.md) | Ativo |
+| 1 | School Hub: Notas e Provas, o rascunho | [chats/1-notas-e-provas.md](chats/1-notas-e-provas.md) | Não começado (trabalho herdado do chat 0) |
 | 2 | Parecer de Meu progresso (#25) e Provas na conta (#30) | [chats/2-meu-progresso-e-provas.md](chats/2-meu-progresso-e-provas.md) | Não começado |
 | 3 | Design da página de lições (Homework Hub) | [chats/3-homework-hub.md](chats/3-homework-hub.md) | Não começado |
 | 4 | Centro de Notas e Simulação | [chats/4-centro-de-notas-e-simulacao.md](chats/4-centro-de-notas-e-simulacao.md) | Não começado |

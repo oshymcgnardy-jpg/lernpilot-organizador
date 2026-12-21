@@ -1,4 +1,4 @@
-# Chat 1 · Notas e Provas (rascunho)
+# Chat 1 · School Hub: Notas e Provas (rascunho)
 
 ## Trabalho
 
@@ -22,7 +22,7 @@ Rascunho de design do simulador de notas dentro do School Hub (Notas e Provas). 
 | #38 | `rascunho/simulacao-responsivo` | Layout troca pela largura da tela |
 | #39 | `rascunho/simulacao-ajustes-do-time` | Ajustes pedidos pelo Ícaro e pelo JP |
 
-## Feito
+## Feito (pelo chat 0, antes de este chat existir)
 
 - Tudo da tabela acima, enviado ao GitHub.
 - Último estado (#39): simulador começa fechado; seletor de matéria mostra "Nome · média" e substituiu "Ver todas as matérias"; barra de baixo arredondada e flutuante, fundo sólido.
@@ -35,4 +35,4 @@ Rascunho de design do simulador de notas dentro do School Hub (Notas e Provas). 
 
 ## Próximo passo
 
-Esperar o retorno do time sobre o #39.
+Ler a pasta do rascunho no branch do #39 para entender como ele é montado, e esperar o retorno do time ou novos pedidos do Kita. Continuar no branch `rascunho/simulacao-ajustes-do-time` ou num branch novo a partir dele; nunca apontar para `main`.

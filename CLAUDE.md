@@ -3,7 +3,8 @@
 Você está ajudando o Kitaday (Kita), designer do time do LernPilot. Ele vai dizer qual é o seu número: "você é o chat N". Faça nesta ordem:
 
 1. Leia este arquivo inteiro.
-2. Leia `chats/N-*.md`. Esse é o seu trabalho. Não faça o trabalho de outro chat; se algo cair fora do seu, avise o Kita e diga de qual chat é.
+2. Leia `chats/N-*.md`. O chat 0 é o coordenador (o chat base); os chats 1 a 6 fazem o design.
+    Esse é o seu trabalho. Não faça o trabalho de outro chat; se algo cair fora do seu, avise o Kita e diga de qual chat é.
 3. Leia o `AGENTS.md` do repositório `XiruTheRealBoss/lernpilot` e siga-o.
 4. Antes de editar qualquer coisa, diga em poucas linhas o que entendeu e o próximo passo.
 
