@@ -28,3 +28,13 @@ Nada ainda.
 ## Próximo passo
 
 Olhar o que o app já tem de lições em `main` e no modelo, e fazer ao Kita as perguntas acima.
+
+## Recado do chat 0 (22/12/2026)
+
+O Kita estava sem computador e uma correção pequena foi feita pelo chat 0, direto na página publicada: https://claude.ai/artifact/JQ72LZG9qwxuBPwFahHag1
+
+- Versão com a correção: `1797970677-8b61`. A anterior, do chat 3, era `1797965530-9329`.
+- Só o `licoes.js` mudou: a busca agora ignora acentos ("funcoes" acha "funções"). A função `simples`, que já existia no teclado do filtro, virou `semAcento`, no topo do arquivo, e a função `partes()` também a usa. O visual não mudou.
+- **Antes de publicar de novo, trazer o `licoes.js` publicado para a pasta local**, senão a correção se perde.
+- O trabalho do Homework Hub ainda não está no GitHub. O Kita ainda não pediu para enviar.
+- As seções "Feito" e "Próximo passo" acima estão desatualizadas; quem atualiza é o chat 3.
